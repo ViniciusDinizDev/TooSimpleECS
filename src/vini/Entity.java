@@ -6,6 +6,7 @@ import java.util.List;
 
 import vini.components.Component;
 
+// A entidade tem como única responsabilidade guardar componentes e rodar os componentes
 public class Entity {
     private List<Component> components;
 
