@@ -1,5 +1,6 @@
 import vini.Entity;
 import vini.components.Message;
+import vini.components.PerguntaPrintMsg;
 import vini.components.PrintMessage;
 
 void main() {
@@ -8,7 +9,13 @@ void main() {
         new PrintMessage() // Adiciona a funcionalidade de printar a mensagem separadamente 
     );
 
+    Entity outraEntidade = new Entity(
+        new Message("Outro teste"),
+        new PerguntaPrintMsg()
+    );
+
     for (;;) {
         entidadeTeste.update();
+        outraEntidade.update();
     }
 }
