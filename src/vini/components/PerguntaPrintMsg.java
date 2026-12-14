@@ -14,6 +14,7 @@ public class PerguntaPrintMsg implements Component {
         var sc = new Scanner(System.in);
         IO.print("Deseja printar a mensagem? (true | false): ");
         boolean print = sc.nextBoolean();
+        sc.close();
         if (print) {
             IO.println(messageComp.msg);
         }

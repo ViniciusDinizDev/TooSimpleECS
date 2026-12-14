@@ -11,7 +11,7 @@ public class Message implements Component{
     }
 
     @Override
-    public void update(Entity entity) {
+    public void update(Entity entity) { // Nesse caso esse componente representa apenas dados
     }
     
 }

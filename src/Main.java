@@ -14,7 +14,7 @@ void main() {
         new PerguntaPrintMsg()
     );
 
-    for (;;) {
+    for (;;) { // Em uma implementação real teria uma classe para guardar as entidades e atualizar todas elas de uma vez
         entidadeTeste.update();
         outraEntidade.update();
     }
