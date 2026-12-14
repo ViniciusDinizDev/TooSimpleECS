@@ -10,7 +10,7 @@ public class PrintMessage implements Component {
         Message messageComp = entity.getComponent(Message.class);
         System.out.println(messageComp.msg);
         try {
-            Thread.sleep(Duration.ofSeconds(10));
+            Thread.sleep(Duration.ofSeconds(2));
         } catch (InterruptedException e) {
             e.printStackTrace();
         }
